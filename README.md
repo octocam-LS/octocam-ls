@@ -37,4 +37,6 @@ Each folder holds exactly two files: `version.txt` (the version string, no newli
 | trigger_esp32oled, OctocamBT_C3 | `esp32:esp32:esp32c3:PartitionScheme=min_spiffs` |
 | LS_ESP8266, Trigger_ESP8266_Touch | `esp8266:esp8266:d1_mini:eesz=4M2M` |
 
-The triggers here are the optocoupler builds (`TRIGGER_OPEN_DRAIN false`), the standard wiring.
+The triggers start with the optocoupler wiring (the standard). From trigger_esp32oled 1.3.1 and
+Trigger_ESP8266_Touch 1.3.1-8266-touch on, a trigger built without an optocoupler is switched in its
+web app with "Invert Trigger" (saved on the trigger), so the same file serves both wirings.
