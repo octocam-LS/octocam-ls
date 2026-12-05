@@ -15,6 +15,7 @@ install the current version once over USB with the
 | `firmware/LS_ESP32C6` | LS sender, XIAO ESP32-C6, normal LED |
 | `firmware/LS_ESP32C6_RGB` | LS sender, XIAO ESP32-C6, RGB LED |
 | `firmware/LS_ESP32S3` | LS sender on the LILYGO T-Energy-S3 |
+| `firmware/LS_IV_ESP32C6` | LS IV sender, XIAO ESP32-C6, 18650 + 12 V UPS board |
 | `firmware/LS_ESP8266` | legacy LS sender, Wemos D1 mini |
 | `firmware/trigger_esp32oled` | trigger, ESP32-C3 with OLED |
 | `firmware/Trigger_ESP8266_Touch` | legacy trigger, Wemos D1 mini, touch button |
@@ -32,7 +33,7 @@ Each folder holds exactly two files: `version.txt` (the version string, no newli
 
 | Folder | Board settings (arduino-cli FQBN) |
 |---|---|
-| LS_ESP32C6, LS_ESP32C6_RGB | `esp32:esp32:XIAO_ESP32C6` |
+| LS_ESP32C6, LS_ESP32C6_RGB, LS_IV_ESP32C6 | `esp32:esp32:XIAO_ESP32C6` |
 | LS_ESP32S3 | `esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,PSRAM=opi` |
 | trigger_esp32oled, OctocamBT_C3 | `esp32:esp32:esp32c3:PartitionScheme=min_spiffs` |
 | LS_ESP8266, Trigger_ESP8266_Touch | `esp8266:esp8266:d1_mini:eesz=4M2M` |
